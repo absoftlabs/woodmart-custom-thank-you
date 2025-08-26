@@ -1,0 +1,138 @@
+/* WoodMart Custom Thank You Page - styles.css
+   All styles are scoped under .wcty-* classes so you can safely adjust as needed.
+   Tip: Use the class names below to override spacing, colors, and typography.
+*/
+
+.wcty-wrapper {
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+.wcty-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.wcty-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.wcty-title {
+  font-size: 32px;
+  margin: 0 0 8px;
+  line-height: 1.25;
+}
+
+.wcty-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin: 0;
+}
+
+.wcty-section-title {
+  font-size: 22px;
+  margin: 28px 0 12px;
+  border-bottom: 2px solid #f2f2f2;
+  padding-bottom: 8px;
+}
+
+.wcty-summary-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px 20px;
+}
+
+.wcty-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.wcty-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.wcty-table th,
+.wcty-table td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  vertical-align: top;
+}
+
+.wcty-table thead th {
+  font-weight: 600;
+  background: #fafafa;
+}
+
+.wcty-table tfoot th {
+  text-align: right;
+}
+
+.wcty-table .wcty-product-name {
+  font-weight: 500;
+}
+
+.wcty-grand-total td,
+.wcty-grand-total th {
+  border-top: 2px solid #e5e5e5;
+  font-size: 18px;
+}
+
+.wcty-addresses .wcty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.wcty-address p {
+  margin: 4px 0;
+}
+
+.wcty-right { text-align: right; }
+
+.wcty-button {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #2d7ef7;
+  color: #fff;
+  text-decoration: none;
+  transition: transform .05s ease, box-shadow .2s ease;
+  box-shadow: 0 6px 14px rgba(45,126,247,0.25);
+}
+.wcty-button:hover { transform: translateY(-1px); }
+.wcty-button:active { transform: translateY(0); }
+
+/* WoodMart alignment helpers (safe, non-invasive) */
+.container.wd-container .wcty-card {
+  /* If WoodMart has tighter containers, this keeps styling consistent */
+}
+.wcty-col p{
+  margin-bottom: 0px !important;
+}
+
+.wd-page-title{
+  display: none !important;
+}
+
+.wcty-address{
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+}
+
+.site-content.wd-content-area.wd-grid-col {
+    --wd-col-lg: 12 !important;
+}
+aside.sidebar-container.sidebar-right.wd-grid-col.wd-sidebar {
+    display: none !important;
+}
